@@ -1,0 +1,6 @@
+{
+  "name": "AuraFinance - Personal Money Tracker",
+  "description": "Simple personal finance and monthly expense tracker with dark mode, easy charts, bill reminders, savings goals, history tracking, and automatic leftover spending budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
